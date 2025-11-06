@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guesser</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="card">
+        <h1 style="text-align: center;">Guess Master</h1>
+        <p style="text-align: center; font-size: 20px;">Try and guess random number between 1 and 100.</p>
+        <p style="text-align: center; font-size: 20px;">You have 10 attempt to guess the right number</p>
+
+        <form>
+            <label for="num" style="text-align: left; font-size: 20px;">Enter Your Guess :</label>
+            <input type="number" name="number" id="num" class="userInput" />
+            <input type="submit" value="Guess Number" id="btn">
+        </form>
+        
+        <div class="hidden">
+            <h3 style="text-align: center; display: none;">Congo!! CORRECT GUESS</h3>
+        </div>
+
+        <h3 style="text-align: center;" class="message"></h3>
+        
+        <div class="info">
+            <h3 style="text-align: center;">Remaining Guess :<span class="guess"></span></h3>
+            <h3 style="text-align: center;">Past Guesses : <span class="prevGuess"></span></h3>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
